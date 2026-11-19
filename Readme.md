@@ -66,14 +66,14 @@ suggestions, chat assistance, and draw-to-code generation.
 </td>
 <td width="50%" valign="top">
 
-### 🪔 [Tribal Mart](https://github.com/Sambully/Tribal-Mart)
-A full-stack marketplace connecting India's tribal cooperatives with conscious buyers — with a
-unique Agent-assisted listing workflow and a Hindi/English language switcher built for tribal
-artisans.
+### 🎯 [Solvd](https://github.com/Sambully/Solvd)
+NEET assessment engine that turns handwritten notes and NCERT pages into authentic NTA-style CBT
+mocks, with negative-marking diagnostics, multiplayer study rooms, and an AI notes-to-video
+micro-lecture studio. Web + Android via Capacitor.
 
-`JavaScript` · `MongoDB` · `AI Agent`
+`Next.js` · `TypeScript` · `PostgreSQL` · `Gemini`
 
-[**`</> Code`**](https://github.com/Sambully/Tribal-Mart)
+[**`Live`**]([https://solvd-ten.vercel.app/])
 
 </td>
 </tr>
@@ -91,18 +91,18 @@ combining a smart assistant with a friendly presence in your pocket.
 </td>
 <td width="50%" valign="top">
 
-### 🔁 [SkillBarter](https://github.com/Sambully/SkillBarter)
-A peer-to-peer platform for exchanging skills — connecting people who want to teach and learn from
-one another directly, with no money involved.
+### 🪔 [Tribal Mart](https://github.com/Sambully/Tribal-Mart)
+A full-stack marketplace connecting India's tribal cooperatives with conscious buyers — with a
+unique Agent-assisted listing workflow and a Hindi/English language switcher built for tribal
+artisans.
 
-`JavaScript` · `Full Stack`
+`JavaScript` · `MongoDB` · `AI Agent`
 
-[**`</> Code`**](https://github.com/Sambully/SkillBarter)
+[**`</> Code`**](https://github.com/Sambully/Tribal-Mart)
 
 </td>
 </tr>
 </table>
-
 <p align="center"><a href="https://github.com/Sambully?tab=repositories"><b>→ See all repositories</b></a></p>
 
 <img src="assets/divider.svg" width="100%" alt="" />

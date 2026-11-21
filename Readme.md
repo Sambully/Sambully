@@ -161,6 +161,6 @@ artisans.
   </a>
 </p>
 
-<p align="center"><i>💡 If you're hiring for internships, need an extra pair of hands on a build, or just want to talk shop about AI agents — my inbox is open.</i></p>
+<p align="center"><i>💡 If you're hiring for SDE or full-stack roles, or need someone who's shipped AI agents and a live product , my inbox is open.</i></p>
 
 <img src="assets/footer.svg" width="100%" alt="Samarth Pal footer" />

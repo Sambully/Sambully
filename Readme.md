@@ -1,14 +1,14 @@
 <a href="https://github.com/Sambully">
-  <img src="assets/hero.svg" width="100%" alt="Samarth Pal — Full Stack Engineer" />
+  <img src="assets/hero.svg" width="100%" alt="Samarth Pal — Full-Stack Engineer, animated ASCII autumn scene" />
 </a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full--Stack-Engineer-34d399?style=for-the-badge&labelColor=0d1117" alt="Full-Stack Engineer" />
-  <img src="https://img.shields.io/badge/Open%20to-Internships-fbbf24?style=for-the-badge&labelColor=0d1117" alt="Open to Internships" />
+  <img src="https://img.shields.io/badge/Full--Stack-Engineer-f97316?style=for-the-badge&labelColor=1c130d" alt="Full-Stack Engineer" />
+  <img src="https://img.shields.io/badge/Open%20to-Internships-fbbf24?style=for-the-badge&labelColor=1c130d" alt="Open to Internships" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sambully&label=Profile%20Views&color=34d399&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Sambully&label=Profile%20Views&color=f97316&style=flat-square" alt="Profile views" />
   <a href="https://www.linkedin.com/in/samarth-pal-908922290/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:samarthpal231251@acropolis.in"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Indore,%20India-fbbf24?style=flat-square&logo=googlemaps&logoColor=0d1117" alt="Location" />
@@ -73,7 +73,7 @@ micro-lecture studio. Web + Android via Capacitor.
 
 `Next.js` · `TypeScript` · `PostgreSQL` · `Gemini`
 
-[**`Live`**]([https://solvd-ten.vercel.app/])
+[**`</> Code`**](https://github.com/Sambully/Solvd) &nbsp; [**`↗ Live`**](https://solvd-ten.vercel.app/)
 
 </td>
 </tr>
@@ -121,8 +121,8 @@ artisans.
 </td></tr>
 <tr><td align="center"><b>Tools & AI</b></td><td>
 <img src="https://skillicons.dev/icons?i=git,github,docker,figma&theme=dark" height="42" alt="Git, GitHub, Docker, Figma" />
-&nbsp;<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&labelColor=0d1117" height="28" alt="Claude Code" />
-&nbsp;<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white&labelColor=0d1117" height="28" alt="n8n" />
+&nbsp;<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&labelColor=1c130d" height="28" alt="Claude Code" />
+&nbsp;<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white&labelColor=1c130d" height="28" alt="n8n" />
 </td></tr>
 </table>
 
@@ -161,6 +161,6 @@ artisans.
   </a>
 </p>
 
-<p align="center"><i>💡 If you're hiring for SDE or full-stack roles, or need someone who's shipped AI agents and a live product , my inbox is open.</i></p>
-
-<img src="assets/footer.svg" width="100%" alt="Samarth Pal footer" />
+<a href="mailto:samarthpal231251@acropolis.in">
+  <img src="assets/footer.svg" width="100%" alt="If you're hiring for SDE or full-stack roles, or need someone who's shipped AI agents and a live product , my inbox is open." />
+</a>

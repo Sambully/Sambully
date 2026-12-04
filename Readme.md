@@ -1,5 +1,5 @@
 <a href="https://github.com/Sambully">
-  <img src="assets/hero.svg?v=3" width="100%" alt="Samarth Pal — Full-Stack Engineer, animated ASCII autumn scene" />
+  <img src="assets/hero-autumn.svg" width="100%" alt="Samarth Pal — Full-Stack Engineer, animated ASCII autumn scene" />
 </a>
 
 <p align="center">
@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Based%20in-Indore,%20India-fbbf24?style=flat-square&logo=googlemaps&logoColor=0d1117" alt="Location" />
 </p>
 
-<img src="assets/divider.svg?v=3" width="100%" alt="" />
+<img src="assets/divider-leaves.svg" width="100%" alt="" />
 
 ## 👋 About Me
 
@@ -28,7 +28,7 @@ where most of my free time goes.
 **Next up** &nbsp;going deeper on DSA and agentic AI system design
 **Down for** &nbsp;SWE/AI internships and collabs on things worth building
 
-<img src="assets/divider.svg?v=3" width="100%" alt="" />
+<img src="assets/divider-leaves.svg" width="100%" alt="" />
 
 ## 💼 Experience
 
@@ -46,7 +46,7 @@ across multiple internal products.
 </td></tr>
 </table>
 
-<img src="assets/divider.svg?v=3" width="100%" alt="" />
+<img src="assets/divider-leaves.svg" width="100%" alt="" />
 
 ## 🌟 Featured Projects
 
@@ -105,7 +105,7 @@ artisans.
 </table>
 <p align="center"><a href="https://github.com/Sambully?tab=repositories"><b>→ See all repositories</b></a></p>
 
-<img src="assets/divider.svg?v=3" width="100%" alt="" />
+<img src="assets/divider-leaves.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -126,7 +126,7 @@ artisans.
 </td></tr>
 </table>
 
-<img src="assets/divider.svg?v=3" width="100%" alt="" />
+<img src="assets/divider-leaves.svg" width="100%" alt="" />
 
 ## 🏆 Hackathons & Competitions
 
@@ -137,15 +137,15 @@ artisans.
 | **CodeSpire 2.0** | 🏁 Finalist |
 | **CodeRelay** | 🧩 Showcased Problem-Solving Skills |
 
-<img src="assets/divider.svg?v=3" width="100%" alt="" />
+<img src="assets/divider-leaves.svg" width="100%" alt="" />
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="assets/stats.svg?v=3" width="600" alt="Samarth's GitHub stats" />
+  <img src="assets/stats-autumn.svg" width="600" alt="Samarth's GitHub stats" />
 </p>
 
-<img src="assets/divider.svg?v=3" width="100%" alt="" />
+<img src="assets/divider-leaves.svg" width="100%" alt="" />
 
 ## 🤝 Let's Connect
 
@@ -162,5 +162,5 @@ artisans.
 </p>
 
 <a href="mailto:samarthpal231251@acropolis.in">
-  <img src="assets/footer.svg?v=3" width="100%" alt="If you're hiring for SDE or full-stack roles, or need someone who's shipped AI agents and a live product , my inbox is open." />
+  <img src="assets/footer-autumn.svg" width="100%" alt="If you're hiring for SDE or full-stack roles, or need someone who's shipped AI agents and a live product , my inbox is open." />
 </a>

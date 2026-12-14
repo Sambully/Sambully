@@ -36,7 +36,7 @@ where most of my free time goes.
 <tr><td width="100%">
 
 ### 🚀 Fullstack & AI Engineer Intern
-**@ [ShipCube LLC](https://shipcube.com)** &nbsp;·&nbsp; `June 2026 – Present`
+**@ [ShipCube LLC](https://shipcube.com)** &nbsp;·&nbsp; `June 2026 – Oct 2026`
 
 Working across full-stack, AI, and robotics projects — building scalable applications, AI agents,
 computer vision systems, and training robots using Vision Language Action models. Contributing to
